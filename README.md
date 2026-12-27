@@ -2,6 +2,7 @@
 
 **A classic Casio-inspired scientific calculator built with HTML, CSS, and Vanilla JavaScript.**
 
+![Casio Scientific Calculator Preview](./preview.png)
 
 ---
 
@@ -28,8 +29,9 @@ Instead of stopping at a basic calculator, I upgraded it into a **Casio fx-991 s
 ## 📂 Project Structure
 
 ```text
-calculater-main/
-├── index.html   # Layout & keypad buttons
-├── style.css    # Casio-inspired theme & LCD styling
-├── script.js    # Calculation & DEG/RAD logic
-└── README.md    # Project documentation
+Scientific-Calci/
+├── index.html    # Layout & keypad buttons
+├── style.css     # Casio-inspired theme & LCD styling
+├── script.js     # Calculation & DEG/RAD logic
+├── preview.png   # Calculator UI screenshot
+└── README.md     # Project documentation
